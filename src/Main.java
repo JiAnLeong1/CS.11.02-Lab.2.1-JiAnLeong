@@ -35,14 +35,14 @@ public class Main {
         System.out.println(nearestNegative);
     }
 
-     // 1. add
+  
     public static int add(int firstNum, int secondNum) {
         return firstNum + secondNum;
     }
 
 
 
-    // 2. add
+    
     public static int add(int firstNum, int secondNum, int thirdNum, int fourthNum) {
         int firstPair = add(firstNum, secondNum);
         int firstTrio = add(firstPair, thirdNum);
@@ -51,7 +51,7 @@ public class Main {
         return fullTotal;
     }
 
-    // 3. morningGreeting
+    
     public static String morningGreeting(String userName) {
         return "早上好, " + userName + "!";
     }
@@ -59,29 +59,29 @@ public class Main {
 
 
 
-    // 4. afternoonGreeting
+    
     public static String afternoonGreeting(String userName) {
         return "下午好, " + userName + "!";
     }
 
-    // 5. triple
+   
     public static String triple(String word) {
         return word + word + word;
     }
 
 
-    // 6. half
+
     public static double half(int wholeNumber) {
         return wholeNumber / 2.0;
     }
 
 
-    // 7. roundPositiveValueToNearestInteger
+    
     public static int roundPositiveValueToNearestInteger(double positiveDecimal) {
         return (int) (positiveDecimal + 0.5);
     }
 
-    // 8. roundNegativeValueToNearestInteger
+    
     public static int roundNegativeValueToNearestInteger(double negativeDecimal) {
         return (int) (negativeDecimal - 0.5);
     }
